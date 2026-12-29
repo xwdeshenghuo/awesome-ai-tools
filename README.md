@@ -341,6 +341,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [AI Models Catalog](https://github.com/i-need-token/ai-models) - Structured YAML catalog of AI models and providers with pricing, context windows, modalities and capabilities.
 - [HandyAI](https://handyai.tools) - Browser-based token counter and API cost calculator for Claude, GPT and Gemini models.
 - [Price Per Token](https://pricepertoken.com) - Compares LLM API pricing across providers, with token counters, cost calculators and benchmark data.
+- [Shuka Planet](https://shukaplanet.com) - Compares AI subscription prices across sellers with sources, verification dates and a read-only MCP endpoint.
 
 ### Specialized AI APIs
 
